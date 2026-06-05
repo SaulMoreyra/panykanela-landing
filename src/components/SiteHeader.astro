@@ -1,0 +1,69 @@
+---
+import { cn, btnFill, focusRing, pagePad } from "@/lib/ui";
+import { whatsappUrl } from "@/lib/contact";
+
+const navLinks = [
+  { label: "Productos", href: "#productos" },
+  { label: "Galería", href: "#galeria" },
+  { label: "Nosotros", href: "#nosotros" },
+  { label: "Contacto", href: "#contacto" },
+];
+
+const navLinkClass = cn(
+  "text-sm no-underline transition-colors duration-150 ease-out",
+  "hover:text-cta active:text-cta-hover",
+  focusRing
+);
+---
+
+<a
+  class={cn(
+    "absolute left-4 top-4 z-50 -translate-y-[200%] bg-foreground px-3 py-2",
+    "text-sm font-medium text-accent-ink no-underline",
+    "focus:translate-y-0",
+    focusRing
+  )}
+  href="#contenido"
+>
+  Saltar al contenido
+</a>
+
+<header
+  class={cn(
+    pagePad,
+    "relative z-10 flex flex-wrap items-center justify-between gap-4 py-6",
+    "max-md:gap-2"
+  )}
+  id="inicio"
+>
+  <a
+    class={cn(
+      "font-serif text-lg font-semibold tracking-[0.14em] no-underline",
+      focusRing
+    )}
+    href="#inicio"
+  >
+    PANYKANELA
+  </a>
+  <nav class="max-md:order-3 max-md:basis-full" aria-label="Principal">
+    <ul class="m-0 flex list-none flex-wrap gap-4 p-0 max-md:justify-start">
+      {
+        navLinks.map((link) => (
+          <li>
+            <a class={navLinkClass} href={link.href}>
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+  <a
+    class={cn(btnFill, "mt-0 shrink-0 px-4")}
+    href={whatsappUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Pedir
+  </a>
+</header>

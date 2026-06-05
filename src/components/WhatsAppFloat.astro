@@ -1,0 +1,29 @@
+---
+import { cn, focusRing } from "@/lib/ui";
+import { whatsappUrl } from "@/lib/contact";
+---
+
+<a
+  href={whatsappUrl}
+  target="_blank"
+  rel="noopener noreferrer"
+  class={cn(
+    "fixed right-6 bottom-6 z-40 flex h-[3.25rem] items-center justify-center",
+    "gap-2 rounded-full bg-whatsapp px-6 text-sm font-semibold text-accent-ink",
+    "no-underline shadow-float transition-transform duration-150 ease-out",
+    "hover:-translate-y-0.5 active:translate-y-0 motion-reduce:hover:translate-y-0",
+    "max-md:h-[3.25rem] max-md:w-[3.25rem] max-md:p-0",
+    focusRing
+  )}
+  aria-label="Contactar por WhatsApp"
+>
+  <img
+    src="/whatsapp.svg"
+    alt=""
+    width="22"
+    height="22"
+    aria-hidden="true"
+    class="shrink-0"
+  />
+  <span class="max-md:hidden">WhatsApp</span>
+</a>

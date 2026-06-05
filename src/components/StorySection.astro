@@ -1,0 +1,32 @@
+---
+import { cn, btnFill, pagePad } from "@/lib/ui";
+import { whatsappUrl } from "@/lib/contact";
+---
+
+<section
+  id="nosotros"
+  class={cn(pagePad, "scroll-mt-6 border-t border-rule pt-16 pb-12")}
+  aria-labelledby="story-heading"
+>
+  <h2
+    id="story-heading"
+    class="m-0 font-serif text-[clamp(2rem,4.5vw,3.25rem)] leading-tight font-semibold tracking-tight wrap-anywhere"
+  >
+    Nuestra historia
+  </h2>
+  <p class="mt-6 max-w-[42ch] text-ink-2">
+    PANYKANELA nació del deseo de compartir la repostería casera con quienes
+    buscan algo auténtico. Horneamos en pequeños lotes, cuidamos cada detalle y
+    elegimos ingredientes de calidad para que cada bocado se sienta especial.
+  </p>
+  <div class="mt-8 max-md:[&_a]:w-full">
+    <a
+      class={btnFill}
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Escribir por WhatsApp
+    </a>
+  </div>
+</section>

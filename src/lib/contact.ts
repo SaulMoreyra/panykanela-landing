@@ -1,7 +1,7 @@
-const WHATSAPP_NUMBER = "525919645036";
+const WHATSAPP_NUMBER = "529514645036";
 
 const defaultMessage = encodeURIComponent(
-  "¡Hola! Me gustaría hacer un pedido de "
+  "¡Hola Panykanela! Me gustaría hacer un pedido de ",
 );
 
 /** Enlace a WhatsApp Business con mensaje prefijado. */

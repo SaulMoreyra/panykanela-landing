@@ -1,0 +1,24 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import HeroSection from "@/components/HeroSection.astro";
+import ProductsSection from "@/components/ProductsSection.astro";
+import GallerySection from "@/components/GallerySection.astro";
+import StorySection from "@/components/StorySection.astro";
+import SiteFooter from "@/components/SiteFooter.astro";
+import WhatsAppFloat from "@/components/WhatsAppFloat.astro";
+---
+
+<BaseLayout>
+  <div class="min-h-dvh">
+    <SiteHeader />
+    <main id="contenido">
+      <HeroSection />
+      <ProductsSection />
+      <GallerySection />
+      <StorySection />
+    </main>
+    <SiteFooter />
+    <WhatsAppFloat />
+  </div>
+</BaseLayout>

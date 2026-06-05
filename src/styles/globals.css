@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 /* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 */
 /* Hallmark · genre: editorial · macrostructure: Photographic · theme: custom (vibe: crema, olivo, terracota artesanal)
  * paper: oklch(98% 0.012 85) · cta: oklch(58% 0.14 45) terracotta · peach: oklch(78% 0.12 55)
@@ -27,9 +29,9 @@
   --color-shadow: oklch(30% 0.04 130 / 0.18);
   --color-scrim: oklch(28% 0.04 130 / 0.55);
 
-  --font-display: var(--font-playfair), "Playfair Display", ui-serif, Georgia, serif;
-  --font-body: var(--font-inter), "Inter", system-ui, sans-serif;
-  --font-accent: var(--font-lora), "Lora", ui-serif, Georgia, serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-accent: "Lora", ui-serif, Georgia, serif;
 
   --space-3xs: 0.25rem;
   --space-2xs: 0.5rem;
@@ -63,4 +65,45 @@
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-short: 180ms;
   --dur-long: 400ms;
+}
+
+@theme inline {
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --color-ink-2: var(--color-ink-2);
+  --color-muted: var(--color-muted);
+  --color-paper-2: var(--color-paper-2);
+  --color-paper-3: var(--color-paper-3);
+  --color-rule: var(--color-rule);
+  --color-rule-2: var(--color-rule-2);
+  --color-cta: var(--color-cta);
+  --color-cta-hover: var(--color-cta-hover);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-peach-wash: var(--color-peach-wash);
+  --color-focus: var(--color-focus);
+  --color-whatsapp: var(--color-whatsapp);
+  --color-scrim: var(--color-scrim);
+  --shadow-float: 0 4px 20px var(--color-shadow);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+  --font-accent: var(--font-accent);
+}
+
+@layer base {
+  html,
+  body {
+    @apply overflow-x-clip;
+  }
+
+  body {
+    @apply min-h-dvh bg-background font-sans text-lg leading-relaxed text-foreground antialiased;
+  }
+
+  a {
+    @apply text-inherit underline-offset-[0.2em] decoration-1;
+  }
+
+  .dialog-scrim::backdrop {
+    background: var(--color-scrim);
+  }
 }

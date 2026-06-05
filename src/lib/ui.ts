@@ -1,4 +1,4 @@
-/** Utilidades Tailwind compartidas (tokens en globals.css @theme). */
+/** Utilidades Tailwind compartidas (tokens en styles/globals.css @theme). */
 
 export const focusRing =
   "focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-focus";

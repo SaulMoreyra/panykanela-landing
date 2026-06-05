@@ -1,0 +1,33 @@
+---
+import { cn, focusRing, pagePad } from "@/lib/ui";
+import { whatsappDisplay, whatsappUrl } from "@/lib/contact";
+---
+
+<footer
+  id="contacto"
+  class={cn(
+    "scroll-mt-6 mt-12 border-t border-rule bg-peach-wash",
+    "py-12 pb-16"
+  )}
+>
+  <div class={cn(pagePad, "max-w-[42ch]")}>
+    <p class="m-0 font-accent text-lg leading-snug italic">
+      Con cariño,
+      <br />
+      <span class="mt-2 block font-sans text-lg font-semibold not-italic">
+        — PANYKANELA
+      </span>
+    </p>
+    <p class="mt-6 text-sm text-muted">
+      P.D. — Los pedidos van por WhatsApp ({whatsappDisplay}).{" "}
+      <a
+        class={cn("text-cta underline", focusRing)}
+        href={whatsappUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Abrir chat
+      </a>.
+    </p>
+  </div>
+</footer>

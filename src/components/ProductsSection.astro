@@ -1,0 +1,104 @@
+---
+import { cn, focusRing, pagePad } from "@/lib/ui";
+import { whatsappUrl } from "@/lib/contact";
+import { images } from "@/lib/images";
+
+const products = [
+  {
+    name: "Pan dulce artesanal",
+    description: "Recetas tradicionales con mantequilla y canela real.",
+    image: images.products.panDulce,
+    alt: "Conchas recién horneadas en bandeja, vainilla y chocolate",
+  },
+  {
+    name: "Pasteles de temporada",
+    description: "Sabores que cambian con cada estación del año.",
+    image: images.products.pasteles,
+    alt: "Tarta de chocolate con fresas, frambuesas y moras",
+  },
+  {
+    name: "Galletas y postres",
+    description: "Porciones perfectas para compartir o regalar.",
+    image: images.products.galletas,
+    alt: "Galletas con mermelada en forma de corazón y azúcar cristal",
+  },
+];
+
+const cardLinkClass = cn(
+  "relative block aspect-[3/4] overflow-hidden border border-rule-2",
+  "bg-paper-2 no-underline transition-[border-color] duration-150",
+  "hover:border-rule",
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-focus",
+  "group"
+);
+
+const cardCtaClass = cn(
+  "w-fit text-sm no-underline transition-colors duration-150",
+  "hover:text-cta active:text-cta-hover",
+  focusRing
+);
+---
+
+<hr
+  class="mx-auto my-0 h-0 w-[calc(100%-clamp(2rem,8vw,5rem))] max-w-[calc(72rem-5rem)] border-0 border-t-[3px] border-foreground"
+  aria-hidden="true"
+/>
+
+<section id="productos" class="scroll-mt-6" aria-labelledby="products-heading">
+  <p
+    class="border-b border-rule py-4 text-center text-xs tracking-widest text-muted uppercase"
+  >
+    Temporada 2026 · tres líneas de repostería
+  </p>
+  <div class={cn(pagePad, "scroll-mt-6 pt-12 pb-4")}>
+    <h2
+      id="products-heading"
+      class="m-0 font-serif text-4xl font-semibold wrap-anywhere"
+    >
+      Lo que horneamos
+    </h2>
+    <p class="mt-4 max-w-[48ch] text-ink-2">
+      Selección de lo mejor de nuestra repostería artesanal. Cada pieza sale en
+      pequeños lotes, lista para compartir.
+    </p>
+  </div>
+  <div
+    class={cn(
+      pagePad,
+      "grid grid-cols-1 gap-8 pb-12 md:grid-cols-3 md:gap-x-8 md:gap-y-10"
+    )}
+  >
+    {
+      products.map((product) => (
+        <article class="grid min-w-0 grid-rows-[auto_auto_auto_auto] gap-4">
+          <a
+            class={cardLinkClass}
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src={product.image}
+              alt={product.alt}
+              width="900"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+              class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+            />
+          </a>
+          <h3 class="m-0 font-serif text-xl font-semibold">{product.name}</h3>
+          <p class="m-0 text-sm text-ink-2">{product.description}</p>
+          <a
+            class={cardCtaClass}
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Consultar disponibilidad
+          </a>
+        </article>
+      ))
+    }
+  </div>
+</section>

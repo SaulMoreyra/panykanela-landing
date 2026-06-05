@@ -1,6 +1,3 @@
-"use client";
-
-import Image from "next/image";
 import { useCallback, useId, useRef, useState } from "react";
 
 import {
@@ -107,14 +104,15 @@ export function PhotoGallery() {
               onClick={() => openItem(item)}
             >
               <span className="relative block aspect-[3/4] w-full shrink-0 overflow-hidden">
-                <Image
+                <img
                   src={item.src}
                   alt=""
                   aria-hidden
-                  fill
-                  sizes="(max-width: 30rem) 100vw, (max-width: 48rem) 50vw, 33vw"
-                  className="object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  width={800}
+                  height={1067}
                   loading="lazy"
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                 />
               </span>
               <span className="flex min-h-[3.25rem] shrink-0 items-center justify-between gap-4 border-t border-rule-2 px-4 py-2">
@@ -169,14 +167,13 @@ export function PhotoGallery() {
                   "bg-paper-2 p-4"
                 )}
               >
-                <Image
+                <img
                   src={active.src}
                   alt={active.alt}
                   width={1200}
                   height={1600}
-                  sizes="(max-width: 48rem) 90vw, 40rem"
+                  decoding="async"
                   className="mx-auto block h-auto max-h-[min(74dvh,38rem)] w-auto max-w-full object-contain"
-                  priority
                 />
               </div>
               <figcaption className="mt-6 grid gap-1 text-center">
