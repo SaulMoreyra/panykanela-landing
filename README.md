@@ -66,33 +66,29 @@ El despliegue es automático mediante GitHub Actions
 (`.github/workflows/deploy.yml`): cada push a `main` compila el sitio y lo
 publica en GitHub Pages.
 
+El sitio se publica en **https://saulmoreyra.github.io/panykanela-landing/**.
+Por eso `astro.config.mjs` define `site: "https://saulmoreyra.github.io"` y
+`base: "/panykanela-landing"`, y las rutas de assets se prefijan con
+`withBase()` (`src/lib/ui.ts`).
+
 Pasos para activarlo (una sola vez):
 
 1. En GitHub: **Settings → Pages → Build and deployment → Source = GitHub
    Actions**.
 2. Haz push a `main`. El workflow compila con `withastro/action` y despliega.
 
-### Dominio propio (`panykanela.mx`)
+### Cambiar a un dominio propio (`panykanela.mx`)
 
-El sitio se publica en el dominio `panykanela.mx` (definido en `public/CNAME`).
-Para que funcione, configura el DNS del dominio apuntando a GitHub Pages:
+1. Crea `public/CNAME` con el contenido `panykanela.mx`.
+2. En `astro.config.mjs` ajusta `site: "https://panykanela.mx"` y elimina
+   (o vacía) `base`.
+3. Actualiza el dominio en `public/robots.txt`.
+4. Configura el DNS del dominio apuntando a GitHub Pages:
+   - Registros **A** del apex a `185.199.108.153`, `185.199.109.153`,
+     `185.199.110.153`, `185.199.111.153`.
+   - (Opcional) **CNAME** de `www` → `saulmoreyra.github.io`.
+5. En **Settings → Pages → Custom domain** confirma el dominio y activa
+   **Enforce HTTPS**.
 
-- Registros **A** de `panykanela.mx` (apex) a las IPs de GitHub Pages:
-  `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
-- (Opcional) Registro **CNAME** de `www` → `saulmoreyra.github.io`.
-
-En **Settings → Pages → Custom domain** confirma `panykanela.mx` y activa
-**Enforce HTTPS**.
-
-### Usar la URL por defecto de GitHub (sin dominio propio)
-
-Si prefieres `https://saulmoreyra.github.io/panykanela-landing/`:
-
-1. Elimina `public/CNAME`.
-2. En `astro.config.mjs` ajusta:
-   ```js
-   site: "https://saulmoreyra.github.io",
-   base: "/panykanela-landing",
-   ```
-3. Prefija las rutas de assets absolutas con `import.meta.env.BASE_URL` y
-   actualiza el dominio en `public/robots.txt`.
+> Las variables `PUBLIC_SITE_URL` y `PUBLIC_BASE_PATH` permiten sobreescribir
+> `site` y `base` sin tocar el código.

@@ -6,7 +6,7 @@ import {
   type GalleryFilter,
   type GalleryItem,
 } from "@/lib/images";
-import { cn, focusRing, pagePad } from "@/lib/ui";
+import { cn, focusRing, pagePad, withBase } from "@/lib/ui";
 
 const chipBase = cn(
   "inline-flex min-h-11 cursor-pointer items-center gap-2 border border-rule-2",
@@ -105,7 +105,7 @@ export function PhotoGallery() {
             >
               <span className="relative block aspect-[3/4] w-full shrink-0 overflow-hidden">
                 <img
-                  src={item.src}
+                  src={withBase(item.src)}
                   alt=""
                   aria-hidden
                   width={800}
@@ -168,7 +168,7 @@ export function PhotoGallery() {
                 )}
               >
                 <img
-                  src={active.src}
+                  src={withBase(active.src)}
                   alt={active.alt}
                   width={1200}
                   height={1600}

@@ -1,8 +1,17 @@
 import { whatsappDisplay, whatsappUrl } from "@/lib/contact";
+import { withBase } from "@/lib/ui";
 
-const SITE_URL = (
-  import.meta.env.PUBLIC_SITE_URL ?? "https://panykanela.mx"
+const SITE_ORIGIN = (
+  import.meta.env.PUBLIC_SITE_URL ?? "https://saulmoreyra.github.io"
 ).replace(/\/$/, "");
+
+/** URL absoluta a partir de una ruta del sitio (incluye la base del deploy). */
+export function absoluteUrl(path: string): string {
+  return new URL(withBase(path), `${SITE_ORIGIN}/`).href;
+}
+
+/** Raíz absoluta del sitio incluyendo la base (sin barra final). */
+const SITE_URL = absoluteUrl("/").replace(/\/$/, "");
 
 /** Datos canónicos del negocio (repostería en Oaxaca). */
 export const business = {
@@ -52,11 +61,6 @@ export const seoKeywords = [
   "panadería artesanal",
   "PANYKANELA",
 ] as const;
-
-/** Construye una URL absoluta a partir de una ruta del sitio. */
-export function absoluteUrl(path: string): string {
-  return new URL(path, `${SITE_URL}/`).href;
-}
 
 /** JSON-LD: negocio local (Bakery) para resultados enriquecidos y SEO local. */
 export function bakeryJsonLd() {

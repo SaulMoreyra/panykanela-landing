@@ -1,5 +1,5 @@
 ---
-import { cn, focusRing, pagePad } from "@/lib/ui";
+import { cn, focusRing, pagePad, withBase } from "@/lib/ui";
 import { whatsappUrl } from "@/lib/contact";
 import { images } from "@/lib/images";
 
@@ -78,7 +78,7 @@ const cardCtaClass = cn(
             rel="noopener noreferrer"
           >
             <img
-              src={product.image}
+              src={withBase(product.image)}
               alt={product.alt}
               width="900"
               height="1200"

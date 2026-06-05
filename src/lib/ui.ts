@@ -26,3 +26,12 @@ export const ctaTextLink = [
 export function cn(...classes: (string | false | undefined)[]) {
   return classes.filter(Boolean).join(" ");
 }
+
+/**
+ * Prefija una ruta de asset con la base del sitio (`import.meta.env.BASE_URL`),
+ * necesario al desplegar en una subcarpeta (GitHub Pages /panykanela-landing/).
+ */
+export function withBase(path: string) {
+  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+  return `${base}/${path.replace(/^\//, "")}`;
+}

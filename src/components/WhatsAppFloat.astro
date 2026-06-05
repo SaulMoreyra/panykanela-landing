@@ -1,5 +1,5 @@
 ---
-import { cn, focusRing } from "@/lib/ui";
+import { cn, focusRing, withBase } from "@/lib/ui";
 import { whatsappUrl } from "@/lib/contact";
 ---
 
@@ -18,7 +18,7 @@ import { whatsappUrl } from "@/lib/contact";
   aria-label="Contactar por WhatsApp"
 >
   <img
-    src="/whatsapp.svg"
+    src={withBase("/whatsapp.svg")}
     alt=""
     width="22"
     height="22"
