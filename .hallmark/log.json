@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-06-04",
+    "macrostructure": "Photographic",
+    "theme": "custom",
+    "theme_axes": "light / high-contrast-serif / warm",
+    "vibe": "crema, olivo, terracota artesanal",
+    "enrichment": "H6 photo folds + F6 uniform grid",
+    "brief": "PANYKANELA · Hallmark redesign: Photographic + N9 nav"
+  },
+  {
+    "date": "2026-06-04",
+    "macrostructure": "Split Studio",
+    "theme": "custom",
+    "theme_axes": "light / high-contrast-serif / warm",
+    "vibe": "crema, olivo, terracota artesanal",
+    "enrichment": "real photography + F6 catalogue",
+    "brief": "PANYKANELA · Hallmark audit: hero hierarchy, peach footer, tokens"
+  },
+  {
+    "date": "2026-06-04",
+    "macrostructure": "Split Studio",
+    "theme": "custom",
+    "theme_axes": "light / italic-serif / warm",
+    "vibe": "crema, olivo, terracota artesanal",
+    "enrichment": "real photography + F6 catalogue",
+    "brief": "Pan y Kanela · audit fixes: WhatsApp, CTA terracota, grid 2+1, Inter body"
+  },
+  {
+    "date": "2026-06-03",
+    "macrostructure": "Split Studio",
+    "theme": "custom",
+    "theme_axes": "light / italic-serif / warm",
+    "vibe": "crema, olivo, terracota artesanal",
+    "enrichment": "F6 editorial photo catalogue + dialog lightbox",
+    "brief": "Pan y Kanela · galería completa 27 fotos con filtros"
+  }
+]

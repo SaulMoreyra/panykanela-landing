@@ -1,0 +1,9 @@
+{
+  "scannedAt": "2026-06-04",
+  "framework": "Next.js 15 App Router",
+  "fontStack": "Playfair Display + Lora (italic body accent) + Inter via next/font",
+  "palette": "OKLCH tokens in tokens.css",
+  "motion": "motion-cut (CSS transitions only)",
+  "spacing": "4pt semantic scale (--space-*)",
+  "preserve": ["font stack", "palette", "Split Studio macrostructure", "N6 masthead", "Ft6 footer"]
+}

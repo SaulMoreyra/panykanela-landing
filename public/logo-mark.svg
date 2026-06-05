@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="logoMarkTitle">
+  <title id="logoMarkTitle">Pan y Kanela</title>
+  <rect width="80" height="80" rx="8" fill="#F2A165"/>
+  <g
+    transform="translate(8 26) scale(0.26)"
+    fill="none"
+    stroke="#4A5D3E"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="1.55"
+  >
+    <path d="M14 34 C6 34 4 26 10 20 C16 14 24 16 28 24 C32 32 24 38 14 34 Z"/>
+    <path d="M28 26 L46 27" stroke-width="1.35"/>
+    <path
+      stroke-width="1.75"
+      d="M46 22 C118 17 158 19 208 23 C218 29 214 37 206 38 C156 42 96 40 46 35 Z"
+    />
+    <path stroke-width="0.95" opacity="0.75" d="M72 25 Q108 22 142 26"/>
+    <path d="M206 27 L224 25" stroke-width="1.35"/>
+    <path
+      d="M224 25 C242 20 256 24 260 34 C264 44 252 50 236 46 C224 42 220 32 224 25 Z"
+    />
+  </g>
+</svg>

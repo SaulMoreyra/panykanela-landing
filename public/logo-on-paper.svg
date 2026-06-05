@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 313" role="img" aria-labelledby="logoPaperTitle logoPaperDesc">
+  <title id="logoPaperTitle">Pan y Kanela</title>
+  <desc id="logoPaperDesc">Logotipo sobre fondo transparente</desc>
+  <g fill="none" stroke="#4A5D3E" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="1.65" d="M48 46 C92 42 128 50 162 46 C198 42 236 48 272 44"/>
+    <path stroke-width="1.9" d="M38 102 C84 106 128 100 162 104 C206 108 252 102 282 106"/>
+    <g transform="translate(28 198)" stroke-width="1.55">
+      <path d="M14 34 C6 34 4 26 10 20 C16 14 24 16 28 24 C32 32 24 38 14 34 Z"/>
+      <path d="M28 26 L46 27" stroke-width="1.35"/>
+      <path
+        stroke-width="1.75"
+        d="M46 22 C118 17 158 19 208 23 C218 29 214 37 206 38 C156 42 96 40 46 35 Z"
+      />
+      <path stroke-width="0.95" opacity="0.75" d="M72 25 Q108 22 142 26"/>
+      <path stroke-width="0.85" opacity="0.7" d="M158 28 Q186 24 200 29"/>
+      <path stroke-width="0.9" opacity="0.65" d="M88 31 Q124 29 150 32"/>
+      <path d="M206 27 L224 25" stroke-width="1.35"/>
+      <path
+        d="M224 25 C242 20 256 24 260 34 C264 44 252 50 236 46 C224 42 220 32 224 25 Z"
+      />
+    </g>
+  </g>
+  <text
+    x="160"
+    y="82"
+    text-anchor="middle"
+    font-family="'Playfair Display', Georgia, 'Times New Roman', serif"
+    font-size="27"
+    font-weight="600"
+    letter-spacing="0.22em"
+    fill="#4A5D3E"
+  >PAN Y KANELA</text>
+  <text
+    x="160"
+    y="132"
+    text-anchor="middle"
+    font-family="'Lora', Georgia, 'Times New Roman', serif"
+    font-size="15.5"
+    font-style="italic"
+    fill="#4A5D3E"
+  >Repostería Artesanal</text>
+</svg>

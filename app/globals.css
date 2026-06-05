@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "../tokens.css";
+
+@theme inline {
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --color-ink-2: var(--color-ink-2);
+  --color-muted: var(--color-muted);
+  --color-paper-2: var(--color-paper-2);
+  --color-paper-3: var(--color-paper-3);
+  --color-rule: var(--color-rule);
+  --color-rule-2: var(--color-rule-2);
+  --color-cta: var(--color-cta);
+  --color-cta-hover: var(--color-cta-hover);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-peach-wash: var(--color-peach-wash);
+  --color-focus: var(--color-focus);
+  --color-whatsapp: var(--color-whatsapp);
+  --color-scrim: var(--color-scrim);
+  --shadow-float: 0 4px 20px var(--color-shadow);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+  --font-accent: var(--font-accent);
+}
+
+@layer base {
+  html,
+  body {
+    @apply overflow-x-clip;
+  }
+
+  body {
+    @apply min-h-dvh bg-background font-sans text-lg leading-relaxed text-foreground antialiased;
+  }
+
+  a {
+    @apply text-inherit underline-offset-[0.2em] decoration-1;
+  }
+
+  .dialog-scrim::backdrop {
+    background: var(--color-scrim);
+  }
+}
